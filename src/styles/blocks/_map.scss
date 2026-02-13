@@ -1,0 +1,12 @@
+@use '../variables' as *;
+
+.map {
+    margin-top: 70px;
+    margin-bottom: 90px;
+    text-align: center;
+
+    &__subtitle {
+        max-width: 540px;
+        margin: 1em auto 60px;
+    }
+}

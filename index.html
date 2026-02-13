@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="format-detection" content="telephone=no">
+    <title>Приглашение на свадьбу</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oranienbaum&family=Prata&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <main class="page">
+      <div class="container">
+        <section class="hero">
+          <h1 class="hero-title">ДОРОГИЕ  ГОСТИ!</h1>
+          <p class="hero-subtitle">Мы&nbsp;будем рады разделить с&nbsp;вами радость неповторимого для нас дня&nbsp;&mdash; дня нашей свадьбы! Приглашаем присоединиться к&nbsp;нашему празднику и&nbsp;украсить его своим присутствием!</p>
+          <h3 class="hero-date">26 июня 2026 г.</h3>
+          <p class="hero-row-text">Будем рады разделить с&nbsp;вами этот счастливый для нас день!</p>
+          <p class="hero-row-text">С любовью, Анна и Александр</p>
+        </section>
+        <hr>
+        <section class="timer" id="timer-container">
+          <h3>До свадьбы осталось</h3>
+          <div class="timer-row" id="timer" data-deadline="2026-06-26T00:00:00+05:00">
+            <div class="timer-item">
+              <p class="timer-item-value" id="days">0</p>
+              <p class="timer-item-text" id="daysText">дней</p>
+            </div>
+          
+            <div class="timer-item">
+              <p class="timer-item-value" id="hours">00</p>
+              <p class="timer-item-text" id="hoursText">часов</p>
+            </div>
+          
+            <div class="timer-item">
+              <p class="timer-item-value" id="minutes">00</p>
+              <p class="timer-item-text" id="minutesText">минут</p>
+            </div>
+          
+            <div class="timer-item">
+              <p class="timer-item-value" id="seconds">00</p>
+              <p class="timer-item-text" id="secondsText">секунд</p>
+            </div>
+          </div>
+        </section>
+        <div class="separator">~</div>
+        <section class="program">
+          <h2 class="program__title">ПРОГРАММА ДНЯ</h2>
+          <div class="program-list">
+            <div class="program-list__item">
+              <div class="program-list__item-time">18:00</div>
+              <div class="program-list__item-icon">
+                <img src="/assets/images/location.png" alt="локация">
+              </div>
+              <div class="program-list__item-text">
+                <b>Сбор гостей</b>
+                <span>Просим взять с&nbsp;собой хорошее настроение и&nbsp;свои улыбки</span>
+              </div>
+            </div>
+            <div class="program-list__item">
+              <div class="program-list__item-time">18:30</div>
+              <div class="program-list__item-icon">
+                <img src="/assets/images/wedding-couple.png" alt="локация">
+              </div>
+              <div class="program-list__item-text">
+                <b>Свадебная церемония</b>
+                <span>На&nbsp;всякий случай приготовьте носовые платочки для трогательного момента</span>
+              </div>
+            </div>
+            <div class="program-list__item">
+              <div class="program-list__item-time">19:00</div>
+              <div class="program-list__item-icon">
+                <img src="/assets/images/dish.png" alt="локация">
+              </div>
+              <div class="program-list__item-text">
+                <b>Праздничный банкет</b>
+                <span>Время вкусной еды, танцев и&nbsp;развлечений</span>
+              </div>
+            </div>
+            <div class="program-list__item">
+              <div class="program-list__item-time">23:00</div>
+              <div class="program-list__item-icon">
+                <img src="/assets/images/just-married.png" alt="локация">
+              </div>
+              <div class="program-list__item-text">
+                <b>Окончание мероприятия</b>
+                <span>К&nbsp;сожалению, даже такой прекрасный вечер может закончиться</span>
+              </div>
+            </div>
+          </div>
+        </section>
+        <div class="separator">~</div>
+        <section class="location">
+          <h2 class="location__title">ЛОКАЦИЯ</h2>
+          <p class="location__subtitle">Наша свадьба пройдет в&nbsp;пространстве &laquo;Гостиная Полины Бочуля&raquo;. Оно находится по&nbsp;адресу: г. Пермь, ул. Героев Хасана, 6/1</p>
+          <div class="location__image">
+            <img src="/assets/images/location.jpg" alt="Гостиная Полины Бочуля">
+          </div>
+        </section>
+        <div class="separator">~</div>
+        <section class="map">
+          <h2 class="map__title">Как добраться</h2>
+          <p class="map__subtitle">Мы&nbsp;подготовили для вас карту, чтобы вы&nbsp;точно добрались и&nbsp;порадовали нас своим присутствием.</p>
+          <div class="map-container">
+            <iframe src="https://yandex.ru/map-widget/v1/?um=constructor%3A6b7ba3af5cc4867c8ddf8c1c0f559b600539990e90ceba448c7ee1b440dd3f21&amp;source=constructor" width="560" height="385" frameborder="0"></iframe>
+          </div>
+        </section>
+        <div class="separator">~</div>
+        <section class="details">
+          <h2 class="details__title">Детали</h2>
+          <div class="details__column">
+            <p class="details__item">Ваши улыбки и&nbsp;смех подарят нам незабываемое счастье в&nbsp;этот день, а&nbsp;пожелания в&nbsp;конвертах помогут осуществить наши мечты!</p>
+            <hr>
+            <p class="details__item">Мы&nbsp;будем благодарны, если&nbsp;Вы воздержитесь от&nbsp;криков &laquo;Горько&raquo; на&nbsp;празднике.</p>
+            <hr>
+            <p class="details__item">Для удобства коммуникации мы создали чат в Телеграм, где Вы можете поближе познакомиться со всеми гостями торжества и задать волнующие Вас вопросы.</p>
+          </div>
+          <a href="#" target="_blank" target="_blank" rel="noopener noreferrer" class="details-btn">
+            Перейти в ТГ-чат
+            <i class="details-btn__icon">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 18 17"
+                fill="none"
+              >
+                <path
+                  d="M1.10353 7.12641L11.8255 2.2694C12.8839 1.76347 16.4733 0.144464 16.4733 0.144464C16.4733 0.144464 18.1299 -0.56385 17.9918 1.15634C17.9458 1.86465 17.5777 4.34375 17.2095 7.02522L16.0591 14.9685C16.0591 14.9685 15.9671 16.1321 15.1848 16.3345C14.4025 16.5369 13.114 15.6262 12.8839 15.4238C12.6999 15.272 9.43264 12.9953 8.23619 11.8822C7.91407 11.5787 7.54594 10.9715 8.28221 10.2632C9.93883 8.59363 11.9176 6.51929 13.114 5.20385C13.6662 4.59672 14.2184 3.18009 11.9176 4.90028L5.42915 9.7067C5.42915 9.7067 4.69287 10.2126 3.31236 9.75729C1.93184 9.30195 0.321243 8.69482 0.321243 8.69482C0.321243 8.69482 -0.783169 7.93591 1.10353 7.12641Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </i>
+          </a>
+        </section>
+        <div class="separator">~</div>
+        <section class="dress">
+          <h2 class="dress__title">ДРЕСС-КОД</h2>
+          <p class="dress__subtitle">Мы&nbsp;очень ждем и&nbsp;с&nbsp;удовольствием готовимся к&nbsp;нашему незабываемому дню! Поддержите нас вашими улыбками и&nbsp;объятиями, а&nbsp;также красивыми нарядами в&nbsp;палитре торжества.</p>
+          <div class="dress__row">
+            <div class="dress__box"></div>
+            <div class="dress__box"></div>
+            <div class="dress__box"></div>
+          </div>
+        </section>
+        <div class="separator">~</div>
+        <section class="form-section">
+          <h2 class="form-section__title">ПРИСУТСТВИЕ НА&nbsp;ТОРЖЕСТВЕ</h2>
+          <p class="form-section__subtitle">Ваши ответы на вопросы очень помогут нам при организации свадьбы. <br><br>Будем ждать ответ до 26 мая 2026 г.</p>
+          <form id="rsvpForm" class="form-section__form">
+            <fieldset class="field">
+              <legend class="legend">Сможете ли вы присутствовать на торжестве?</legend>
+  
+              <label class="radio">
+                <input type="radio" name="attendance" value="придут" required />
+                <span>Я приду / Мы придём</span>
+              </label>
+  
+              <label class="radio">
+                <input type="radio" name="attendance" value="не смогут" required />
+                <span>Прийти не получится</span>
+              </label>
+            </fieldset>
+  
+            <div class="field">
+              <label class="label" for="names">Имя Фамилия</label>
+              <p class="hint">
+                Если вы будете парой или семьёй — внесите все имена и фамилии через запятую
+              </p>
+              <input
+                id="names"
+                name="names"
+                required
+              >
+            </div>
+  
+            <fieldset class="field">
+              <legend class="legend">Предпочтения по напиткам (можно несколько)</legend>
+  
+              <label class="check"><input type="checkbox" name="drinks" value="Вино красное" /> <span>Вино красное</span></label>
+              <label class="check"><input type="checkbox" name="drinks" value="Вино белое" /> <span>Вино белое</span></label>
+              <label class="check"><input type="checkbox" name="drinks" value="Виски" /> <span>Виски</span></label>
+              <label class="check"><input type="checkbox" name="drinks" value="Водка" /> <span>Водка</span></label>
+              <label class="check"><input type="checkbox" name="drinks" value="Шампанское" /> <span>Шампанское</span></label>
+              <label class="check"><input type="checkbox" name="drinks" value="Что-нибудь безалкогольное" /> <span>Что-нибудь безалкогольное</span></label>
+            </fieldset>
+  
+            <!-- honeypot (антиспам) -->
+            <input name="company" autocomplete="off" tabindex="-1" class="hp" />
+  
+            <button type="submit" class="btn" id="form-btn">Отправить</button>
+            <p id="status" class="status" aria-live="polite"></p>
+          </form>
+        </section>
+      </div>
+    </main>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

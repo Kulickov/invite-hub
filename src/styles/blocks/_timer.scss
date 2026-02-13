@@ -1,0 +1,31 @@
+@use '../variables' as *;
+
+.timer {
+    text-align: center;
+
+    &-row {
+        display: grid;
+        grid-template-columns: repeat(4, 120px);
+        gap: 20px;
+        justify-content: center;
+        margin: 60px auto;
+    }
+
+    &-item {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+        &-value {
+            font-family: $second-font;
+            font-size: 50px;
+            margin-bottom: 10px;
+            margin: 0;
+        }
+
+        &-text {
+            font-size: 18px;
+            margin-top: 10px;
+        }
+    }
+}

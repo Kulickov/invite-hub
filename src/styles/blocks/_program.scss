@@ -1,0 +1,59 @@
+@use '../variables' as *;
+
+.program {
+    padding-top: 40px;
+    margin-bottom: 90px;
+
+    &__title {
+        text-align: center;
+        margin-bottom: 90px;
+    }
+
+    &-list {
+        display: flex;
+        flex-direction: column;
+        gap: 90px;
+        padding-left: 90px;
+
+        &__item {
+            display: flex;
+            gap: 40px;
+
+            &-time {
+                flex: 0 0 120px;
+                font-family: $second-font;
+                font-size: 30px;
+                font-weight: 700;
+                text-align: right;
+            }
+    
+            &-icon {
+                flex: 0 0 84px;
+                width: 84px;
+                height: 84px;
+
+                img {
+                    width: 100%;
+                    height: 100%;
+                    object-fit: cover;
+                }
+            }
+    
+            &-text {
+                display: flex;
+                flex-direction: column;
+                gap: 40px;
+                font-size: 18px;
+
+                b {
+                    font-weight: 500;
+                    font-size: 18px;
+                }
+    
+                span {
+                    font-size: 17px;
+                }
+            }
+        }
+    }
+}
